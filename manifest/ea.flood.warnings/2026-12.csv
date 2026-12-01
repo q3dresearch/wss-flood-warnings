@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+ea.flood.warnings,https://environment.data.gov.uk/flood-monitoring/id/floods,2026-12-01T05:53:11Z,200,application/json,56675,543987d276e11cc3be830faf66bc80b8d7e46bb5fd53d202ae1fdc871d778f41,,"Tue, 01 Dec 2026 05:33:11 GMT",changed,raw/ea.flood.warnings/2026/12/20261201T055311Z-543987d276e1.json.gz,,
